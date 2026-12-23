@@ -361,11 +361,4 @@
       window.location.href = `mailto:${email}`;
     }
   });
-
-  /* ---------- Local clock ---------- */
-  const timeEl = $("#local-time");
-  const fmt = new Intl.DateTimeFormat("en-IN", { hour: "2-digit", minute: "2-digit", hour12: false, timeZone: "Asia/Kolkata" });
-  const updateClock = () => { timeEl.textContent = fmt.format(new Date()); };
-  updateClock();
-  setInterval(updateClock, 30000);
 })();
